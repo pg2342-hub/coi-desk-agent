@@ -109,7 +109,7 @@ def dashboard(ms):
         s = ms["setups"][k]
         extra = ""
         if k == "claude" and "cost_usd_per_request" in s:
-            extra = f'<span>${s["cost_usd_per_request"]:.3f} and {s["latency_s_median"]:.1f} s per request (median)</span>'
+            extra = f'<span>${s["cost_usd_per_request"]:.3f} per request on average, {s["latency_s_median"]:.1f} s median</span>'
         tiles.append(f'<div class="tile"><b>{s["approve_as_is"]}<small> of {ms["requests"]}</small></b><span>{e(names[k])}: drafts approvable as is</span>'
                      f'<span>{s["wrong_certificates"]} wrong certificate{"s" if s["wrong_certificates"] != 1 else ""}</span>{extra}</div>')
     gaps = ms["gap_types"]
