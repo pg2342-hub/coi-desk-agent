@@ -1,0 +1,179 @@
+{
+ "requests": 122,
+ "weeks": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "setups": {
+  "naive": {
+   "weekly": {
+    "1": {
+     "requests": 30,
+     "approve_as_is": 10,
+     "wrong_certificates": 13,
+     "gaps_caught": 0
+    },
+    "2": {
+     "requests": 30,
+     "approve_as_is": 8,
+     "wrong_certificates": 12,
+     "gaps_caught": 3
+    },
+    "3": {
+     "requests": 32,
+     "approve_as_is": 10,
+     "wrong_certificates": 12,
+     "gaps_caught": 1
+    },
+    "4": {
+     "requests": 30,
+     "approve_as_is": 11,
+     "wrong_certificates": 10,
+     "gaps_caught": 1
+    }
+   },
+   "decisions": {
+    "issue": 114,
+    "ask": 3,
+    "gap": 5
+   },
+   "approve_as_is": 39,
+   "wrong_certificates": 47
+  },
+  "rules": {
+   "weekly": {
+    "1": {
+     "requests": 30,
+     "approve_as_is": 20,
+     "wrong_certificates": 4,
+     "gaps_caught": 9
+    },
+    "2": {
+     "requests": 30,
+     "approve_as_is": 20,
+     "wrong_certificates": 1,
+     "gaps_caught": 14
+    },
+    "3": {
+     "requests": 32,
+     "approve_as_is": 27,
+     "wrong_certificates": 0,
+     "gaps_caught": 13
+    },
+    "4": {
+     "requests": 30,
+     "approve_as_is": 23,
+     "wrong_certificates": 1,
+     "gaps_caught": 9
+    }
+   },
+   "decisions": {
+    "issue": 73,
+    "gap": 45,
+    "ask": 4
+   },
+   "approve_as_is": 90,
+   "wrong_certificates": 6
+  }
+ },
+ "label_mix": {
+  "issue": 67,
+  "gap": 51,
+  "ask": 4
+ },
+ "gap_types": [
+  [
+   "pnc",
+   16
+  ],
+  [
+   "waiver_gl",
+   12
+  ],
+  [
+   "ai_ongoing",
+   10
+  ],
+  [
+   "waiver_wc",
+   10
+  ],
+  [
+   "waiver_auto",
+   9
+  ],
+  [
+   "umbrella",
+   8
+  ],
+  [
+   "notice",
+   8
+  ],
+  [
+   "gl_agg",
+   6
+  ],
+  [
+   "gl_occ",
+   6
+  ],
+  [
+   "other:professional liability",
+   5
+  ],
+  [
+   "ai_completed",
+   5
+  ],
+  [
+   "expired_gl",
+   5
+  ],
+  [
+   "other:pollution liability",
+   4
+  ],
+  [
+   "ai_auto",
+   4
+  ],
+  [
+   "other:alternate employer endorsement",
+   3
+  ],
+  [
+   "no_auto",
+   3
+  ],
+  [
+   "auto_any",
+   2
+  ]
+ ],
+ "by_am": {
+  "AM 1": {
+   "issue": 28,
+   "gap": 7,
+   "ask": 1
+  },
+  "AM 2": {
+   "issue": 8,
+   "gap": 16
+  },
+  "AM 3": {
+   "issue": 12,
+   "gap": 12,
+   "ask": 2
+  },
+  "AM 4": {
+   "issue": 19,
+   "gap": 16
+  },
+  "Unassigned": {
+   "ask": 1
+  }
+ }
+}

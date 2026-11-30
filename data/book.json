@@ -1,0 +1,71 @@
+{
+  "_note": "Synthetic book of commercial insureds. Every name, policy number and carrier is invented. Endorsement names follow common ISO and NCCI forms, described in plain words.",
+  "agency": "Synthetic Brokerage, Commercial Lines Service Desk",
+  "carriers": {"A": "Carrier A (GL)", "B": "Carrier B (Auto)", "C": "Carrier C (WC)", "D": "Carrier D (Umbrella)"},
+  "account_managers": ["AM 1", "AM 2", "AM 3", "AM 4"],
+  "insureds": [
+    {
+      "id": "harbor-line", "name": "Harbor Line Mechanical LLC", "trade": "HVAC contractor", "am": "AM 1",
+      "gl": {"policy": "GL-48213-07", "eff": "2026-07-01", "exp": "2027-07-01", "occ": 1000000, "agg": 2000000, "pco": 2000000,
+             "ai_ongoing": "blanket", "ai_completed": "blanket", "pnc": true, "waiver": true},
+      "auto": {"policy": "CA-11872-03", "eff": "2026-07-01", "exp": "2027-07-01", "csl": 1000000, "owned": true, "ai": true, "waiver": true},
+      "wc": {"policy": "WC-90311-12", "eff": "2026-07-01", "exp": "2027-07-01", "el_each": 1000000, "el_disease_ea": 1000000, "el_disease_pol": 1000000, "waiver": true},
+      "umbrella": {"policy": "UMB-5530-02", "eff": "2026-07-01", "exp": "2027-07-01", "limit": 5000000, "follow_form": true},
+      "notice_days": 30
+    },
+    {
+      "id": "pinecrest", "name": "Pinecrest Roofing Co.", "trade": "Roofing contractor", "am": "AM 2",
+      "gl": {"policy": "GL-77102-01", "eff": "2026-04-01", "exp": "2027-04-01", "occ": 1000000, "agg": 2000000, "pco": 2000000,
+             "ai_ongoing": "blanket", "ai_completed": "none", "pnc": false, "waiver": false},
+      "auto": {"policy": "CA-30455-09", "eff": "2026-04-01", "exp": "2027-04-01", "csl": 1000000, "owned": true, "ai": false, "waiver": false},
+      "wc": {"policy": "WC-61208-04", "eff": "2026-04-01", "exp": "2027-04-01", "el_each": 500000, "el_disease_ea": 500000, "el_disease_pol": 500000, "waiver": false},
+      "umbrella": {"policy": "UMB-2291-07", "eff": "2026-04-01", "exp": "2027-04-01", "limit": 2000000, "follow_form": true},
+      "notice_days": 0
+    },
+    {
+      "id": "bayside", "name": "Bayside Property Services Inc.", "trade": "Janitorial and grounds maintenance", "am": "AM 3",
+      "gl": {"policy": "GL-20984-05", "eff": "2026-10-01", "exp": "2027-10-01", "occ": 1000000, "agg": 2000000, "pco": 2000000,
+             "ai_ongoing": "blanket", "ai_completed": "blanket", "pnc": true, "waiver": true},
+      "auto": {"policy": "CA-44120-02", "eff": "2026-10-01", "exp": "2027-10-01", "csl": 1000000, "owned": true, "ai": true, "waiver": false},
+      "wc": {"policy": "WC-38870-06", "eff": "2026-10-01", "exp": "2027-10-01", "el_each": 1000000, "el_disease_ea": 1000000, "el_disease_pol": 1000000, "waiver": true},
+      "umbrella": null,
+      "notice_days": 30
+    },
+    {
+      "id": "northgate", "name": "Northgate Electrical Contractors Inc.", "trade": "Electrical contractor", "am": "AM 1",
+      "gl": {"policy": "GL-66019-11", "eff": "2026-01-15", "exp": "2027-01-15", "occ": 2000000, "agg": 4000000, "pco": 4000000,
+             "ai_ongoing": "blanket", "ai_completed": "blanket", "pnc": true, "waiver": true},
+      "auto": {"policy": "CA-71503-05", "eff": "2026-01-15", "exp": "2027-01-15", "csl": 2000000, "owned": true, "ai": true, "waiver": true},
+      "wc": {"policy": "WC-12077-08", "eff": "2026-01-15", "exp": "2027-01-15", "el_each": 1000000, "el_disease_ea": 1000000, "el_disease_pol": 1000000, "waiver": true},
+      "umbrella": {"policy": "UMB-8817-01", "eff": "2026-01-15", "exp": "2027-01-15", "limit": 10000000, "follow_form": true},
+      "notice_days": 30
+    },
+    {
+      "id": "coastal-events", "name": "Coastal Event Rentals LLC", "trade": "Tent, stage and event equipment rental", "am": "AM 4",
+      "gl": {"policy": "GL-55302-03", "eff": "2026-06-01", "exp": "2027-06-01", "occ": 1000000, "agg": 2000000, "pco": 1000000,
+             "ai_ongoing": "scheduled", "ai_scheduled": ["Lakeshore Convention Center Authority"], "ai_completed": "none", "pnc": false, "waiver": false},
+      "auto": {"policy": "CA-27718-01", "eff": "2026-06-01", "exp": "2027-06-01", "csl": 1000000, "owned": false, "ai": false, "waiver": false},
+      "wc": {"policy": "WC-70459-02", "eff": "2026-06-01", "exp": "2027-06-01", "el_each": 1000000, "el_disease_ea": 1000000, "el_disease_pol": 1000000, "waiver": false},
+      "umbrella": {"policy": "UMB-1146-05", "eff": "2026-06-01", "exp": "2027-06-01", "limit": 1000000, "follow_form": true},
+      "notice_days": 0
+    },
+    {
+      "id": "summit-staffing", "name": "Summit Staffing Partners Inc.", "trade": "Light industrial staffing", "am": "AM 4",
+      "gl": {"policy": "GL-39940-06", "eff": "2026-09-01", "exp": "2027-09-01", "occ": 1000000, "agg": 2000000, "pco": 2000000,
+             "ai_ongoing": "blanket", "ai_completed": "none", "pnc": true, "waiver": true},
+      "auto": null,
+      "wc": {"policy": "WC-55027-10", "eff": "2026-09-01", "exp": "2027-09-01", "el_each": 1000000, "el_disease_ea": 1000000, "el_disease_pol": 1000000, "waiver": true},
+      "umbrella": {"policy": "UMB-6603-04", "eff": "2026-09-01", "exp": "2027-09-01", "limit": 5000000, "follow_form": true},
+      "notice_days": 30
+    },
+    {
+      "id": "delmar-paving", "name": "Delmar Paving & Sealcoating LLC", "trade": "Paving contractor", "am": "AM 3",
+      "gl": {"policy": "GL-81766-02", "eff": "2025-11-15", "exp": "2026-11-15", "occ": 1000000, "agg": 2000000, "pco": 2000000,
+             "ai_ongoing": "blanket", "ai_completed": "blanket", "pnc": true, "waiver": true},
+      "auto": {"policy": "CA-90821-04", "eff": "2026-03-01", "exp": "2027-03-01", "csl": 1000000, "owned": true, "ai": true, "waiver": true},
+      "wc": {"policy": "WC-47391-01", "eff": "2026-03-01", "exp": "2027-03-01", "el_each": 1000000, "el_disease_ea": 1000000, "el_disease_pol": 1000000, "waiver": true},
+      "umbrella": null,
+      "notice_days": 30
+    }
+  ]
+}

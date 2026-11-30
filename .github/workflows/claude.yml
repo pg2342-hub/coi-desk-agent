@@ -1,0 +1,39 @@
+name: claude runs
+on:
+  workflow_dispatch:
+    inputs:
+      skip_month:
+        description: "Skip the month replay (eval runs only)"
+        type: boolean
+        default: false
+permissions:
+  contents: write
+jobs:
+  record:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Record live Claude runs
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          test -n "$ANTHROPIC_API_KEY" || { echo "Add the ANTHROPIC_API_KEY repository secret first"; exit 1; }
+          python scripts/record_claude.py ${{ inputs.skip_month && '--skip-month' || '' }}
+      - name: Grade and rebuild the demo
+        run: |
+          golive run golive.yml --agent agent:claude_replay --out reports/claude || true
+          golive run golive.yml --agent agent:naive_agent --out reports/naive || true
+          golive run golive.yml --agent agent:rules_agent --out reports/rules || true
+          python scripts/score_month.py
+          python scripts/build_demo.py
+      - name: Commit the recorded runs
+        run: |
+          git config user.name "Pranav Gudise"
+          git config user.email "273664482+pg2342-hub@users.noreply.github.com"
+          git add runs reports docs
+          git commit -m "Record Claude runs and rebuild the demo" || echo "nothing to commit"
+          git push
