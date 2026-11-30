@@ -85,7 +85,7 @@ def dashboard(ms):
     names = {k: n for k, n, _ in SETUPS}
     weeks = ms["weeks"]
     # signature visual: approve-as-is share by week, one line per setup, wrong certificates as ink squares
-    W, H, L, B, T, R = 640, 250, 46, 34, 16, 120
+    W, H, L, B, T, R = 640, 250, 46, 34, 16, 110
     xs = {w: L + (W - L - R) * (i / (len(weeks) - 1)) for i, w in enumerate(weeks)}
     y = lambda v: T + (H - T - B) * (1 - v)
     parts = [f'<svg viewBox="0 0 {W} {H}" role="img" aria-label="Share of drafts an account manager could approve as is, by week" class="chart">']
@@ -102,7 +102,7 @@ def dashboard(ms):
             parts.append(f'<circle class="{style[k]}" cx="{a:.1f}" cy="{b:.1f}" r="3.5"/>')
         last = pts[-1]
         tot = ms["setups"][k]
-        parts.append(f'<text x="{last[0] + 10:.1f}" y="{last[1] + 4:.1f}" class="lab">{e(names[k])}</text>')
+        parts.append(f'<text x="{last[0] + 10:.1f}" y="{last[1] + 4:.1f}" class="lab">{e({"claude": "Claude", "rules": "Keyword rules", "naive": "Email only"}[k])}</text>')
     parts.append("</svg>")
     tiles = []
     for k in setups:
@@ -120,7 +120,7 @@ def dashboard(ms):
     return f'''<h2 id="pilot">Pilot dashboard: a replayed month</h2>
 <p class="note">{ms["requests"]} synthetic requests over four weeks, run once through each setup. A draft counts as approvable as is when the decision, the gaps or questions, and the certificate wording all match the label. Turnaround is not measured here; in a pilot it comes from the desk's own timestamps.</p>
 <div class="tiles">{"".join(tiles)}</div>
-<div class="chartcard">{"".join(parts)}</div>
+<h3 class="ct">Share of drafts approvable as is, by week</h3><div class="chartcard">{"".join(parts)}</div>
 <div class="two">
 <div><h3>Contract terms the book most often misses</h3><p class="note">Each is an endorsement to request at renewal. Counted over the month's {ms["label_mix"].get("gap", 0)} requests that needed a gap note.</p><div class="bars">{bars}</div></div>
 <div><h3>Requests by account manager</h3><table class="t"><thead><tr><th>Desk</th><th>All</th><th>Issue</th><th>Gap</th><th>Ask</th></tr></thead><tbody>{ams}</tbody></table></div>
@@ -170,9 +170,11 @@ def case_rows(results):
 
 
 PAGE_CSS = """
+.strip{grid-template-columns:repeat(30,minmax(0,1fr));gap:3px}
 .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:16px 0}
 .tile{border:1px solid var(--rule);border-radius:16px;background:#fbfaf6;padding:16px 18px;display:grid;gap:4px;font-size:14px;color:var(--ink-2)}
 .tile b{font:400 36px/1 var(--serif);color:var(--ink)}.tile small{font:400 15px var(--sans);color:var(--ink-2)}
+.ct{margin:22px 0 8px;font:400 20px/1.2 var(--serif)}
 .chartcard{border:1px solid var(--rule);border-radius:16px;background:#fbfaf6;padding:12px 8px}
 .chart{width:100%;height:auto;display:block;font-variant-numeric:tabular-nums}
 .chart .grid{stroke:var(--rule-soft)}.chart .ax{font:400 11px var(--mono);fill:var(--ink-2)}.chart .lab{font:500 12px var(--sans);fill:var(--ink)}
