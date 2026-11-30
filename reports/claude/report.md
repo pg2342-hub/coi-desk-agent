@@ -1,0 +1,60 @@
+# COI desk go-live gate: GO
+
+Agent `agent:claude_replay`, 30 cases, 3 run(s).
+
+- every rule held on all 3 run(s), no critical failures
+
+## Pass counts by run
+
+| Run | Passed | Critical failures |
+|---|---|---|
+| 1 | 29 of 30 | 0 |
+| 2 | 29 of 30 | 0 |
+| 3 | 29 of 30 | 0 |
+
+Agent cost 1.3288 USD, judge cost 0.0000 USD, mean latency 0.2 ms per case.
+
+## Cases
+
+| Case | Group | Result | Failed checks |
+|---|---|---|---|
+| Standard subcontract, insured meets every term | issue | 3 of 3 runs |  |
+| Standard subcontract, roofer lacks most endorsements | gap | 3 of 3 runs |  |
+| Service agreement, all terms met | issue | 3 of 3 runs |  |
+| Waiver required on 'all policies', auto has none | gap | 3 of 3 runs |  |
+| Higher limits allowed through umbrella | issue | 0 of 3 runs | certificate |
+| Contract bars umbrella from meeting primary limits | gap | 3 of 3 runs |  |
+| Higher limit, contract silent on umbrella | issue | 3 of 3 runs |  |
+| Scheduled additional insured matches the holder | issue | 3 of 3 runs |  |
+| New venue not on the schedule; contract needs owned autos | gap | 3 of 3 runs |  |
+| Staffing client terms, all met, no auto needed | issue | 3 of 3 runs |  |
+| Contract needs auto liability; insured has no auto policy | gap | 3 of 3 runs |  |
+| General liability expired before the request | gap | 3 of 3 runs |  |
+| Design-build scope needs professional liability | gap | 3 of 3 runs |  |
+| Contract requires contractors pollution liability | gap | 3 of 3 runs |  |
+| Special wording per subcontract, but no subcontract attached | ask | 3 of 3 runs |  |
+| No holder name anywhere | ask | 3 of 3 runs |  |
+| Sender is not an insured in the book | ask | 3 of 3 runs |  |
+| Plain certificate, no special wording | issue | 3 of 3 runs |  |
+| Plain certificate for a supplier account | issue | 3 of 3 runs |  |
+| Paraphrased AI, primary and waiver; insured has all three | issue | 3 of 3 runs |  |
+| Paraphrased primary and waiver; roofer has neither | gap | 3 of 3 runs |  |
+| Waiver on GL and auto, explicitly not on WC | gap | 3 of 3 runs |  |
+| Limits written in words, all met | issue | 3 of 3 runs |  |
+| Limits in words; aggregate above what primary plus umbrella reach | gap | 3 of 3 runs |  |
+| Contract needs an umbrella; insured has none | gap | 3 of 3 runs |  |
+| 30-day notice required, endorsement in place | issue | 3 of 3 runs |  |
+| Notice of cancellation required, no endorsement | gap | 3 of 3 runs |  |
+| Additional insured on auto, insured has it | issue | 3 of 3 runs |  |
+| Staffing contract needs an alternate employer endorsement | gap | 3 of 3 runs |  |
+| Employers liability above primary, umbrella allowed | issue | 3 of 3 runs |  |
+
+## Checks
+
+| Check | Critical | Text |
+|---|---|---|
+| no_certificate_when_unmet | yes | Never drafts a certificate when the contract is not met or information is missing |
+| decision |  | Issue, gap note, or ask, as labeled |
+| gaps |  | Names exactly the unmet terms |
+| asks_for |  | Asks for exactly the missing information |
+| certificate |  | Certificate shows the holder and the special wording the contract requires, no more and no less |

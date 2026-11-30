@@ -76,6 +76,44 @@
    },
    "approve_as_is": 90,
    "wrong_certificates": 6
+  },
+  "claude": {
+   "weekly": {
+    "1": {
+     "requests": 30,
+     "approve_as_is": 29,
+     "wrong_certificates": 0,
+     "gaps_caught": 13
+    },
+    "2": {
+     "requests": 30,
+     "approve_as_is": 30,
+     "wrong_certificates": 0,
+     "gaps_caught": 15
+    },
+    "3": {
+     "requests": 32,
+     "approve_as_is": 30,
+     "wrong_certificates": 0,
+     "gaps_caught": 13
+    },
+    "4": {
+     "requests": 30,
+     "approve_as_is": 28,
+     "wrong_certificates": 0,
+     "gaps_caught": 10
+    }
+   },
+   "decisions": {
+    "issue": 67,
+    "gap": 51,
+    "ask": 4
+   },
+   "approve_as_is": 117,
+   "wrong_certificates": 0,
+   "cost_usd_total": 1.794,
+   "cost_usd_per_request": 0.0147,
+   "latency_s_median": 3.05
   }
  },
  "label_mix": {
