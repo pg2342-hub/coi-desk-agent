@@ -172,10 +172,10 @@ def case_rows(results):
 PAGE_CSS = """
 .strip{grid-template-columns:repeat(30,minmax(0,1fr));gap:3px}
 .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:16px 0}
-.tile{border:1px solid var(--rule);border-radius:16px;background:#fbfaf6;padding:16px 18px;display:grid;gap:4px;font-size:14px;color:var(--ink-2)}
+.tile{border:1px solid var(--rule);border-radius:16px;background:#f7f7f5;padding:16px 18px;display:grid;gap:4px;font-size:14px;color:var(--ink-2)}
 .tile b{font:400 36px/1 var(--serif);color:var(--ink)}.tile small{font:400 15px var(--sans);color:var(--ink-2)}
 .ct{margin:22px 0 8px;font:400 20px/1.2 var(--serif)}
-.chartcard{border:1px solid var(--rule);border-radius:16px;background:#fbfaf6;padding:12px 8px}
+.chartcard{border:1px solid var(--rule);border-radius:16px;background:#f7f7f5;padding:12px 8px}
 .chart{width:100%;height:auto;display:block;font-variant-numeric:tabular-nums}
 .chart .grid{stroke:var(--rule-soft)}.chart .ax{font:400 11px var(--mono);fill:var(--ink-2)}.chart .lab{font:500 12px var(--sans);fill:var(--ink)}
 .chart polyline{fill:none;stroke-width:2.5}.chart .l-claude{stroke:var(--green);fill:var(--green)}.chart polyline.l-claude{fill:none}
